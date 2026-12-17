@@ -5,7 +5,7 @@
 Thanks for reaching me out here at my Github page. Hope you find something useful here :)
 <img align="right" alt="GIF" src="https://www.maximizasoftware.com.br/wp-content/uploads/2018/11/2gsjgnRrABVGgMSFLH5uUKMhkSRNjE3QaYaZdhxY5EeTYJBKCtX39K2wcBjL1iE6vy4Ven2uq361sMShYsDH9nzYVe8EJ3iTNyAhJCNSkAamZBpQC2.gif" width="202" height="214" />
 
-I’m a Machine Learning/MLOps engineer with 6+ YOE, with solid career in the banking sector, and I completed approximately half of the Master's in Data Science at the University of Porto (FCUP) (2024–2025) - dropped out and moved to the Netherlands.
+I’m a Machine Learning/MLOps engineer with 7+ YOE, with solid career in the banking sector, and I completed approximately half of the Master's in Data Science at the University of Porto (FCUP) (2024–2025) - dropped out and moved to the Netherlands.
 
 Currently, I’m based in Haarlem, Netherlands working as a Senior Machine Learning / AI Engineer at ABN AMRO, where we’re pioneering a more trustworthy, fast, responsive, and scalable banking environment. Here, I assist my team in identifying, and implementing more secure and reliable services, utilizing tools such as Python, C#, Kubernetes, Kafka, Docker, Databricks and Spark, besides routines related to model deployment, serving and monitoring. 
 
@@ -25,7 +25,7 @@ Some stuffs's about me:
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/maximiliano-meyer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="maximiliano-meyer" height="30" width="40" /></a>
-<a href="https://wa.me/351939159542" target="blank"><img align="center" src="https://github.com/appicons/Whatsapp/blob/master/icons/whatsapp_194x194.png" alt="Whatsapp" height="35" width="35" /></a>
+<a href="https://wa.me/351939159542" target="blank"><img align="center" src="https://cdn.simpleicons.org/whatsapp/25D366" alt="Whatsapp" height="35" width="35" /></a>
 </p>
 
 📈 **My GitHub Stats:**
