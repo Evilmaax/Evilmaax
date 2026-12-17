@@ -7,14 +7,13 @@ Thanks for reaching me out here at my Github page. Hope you find something usefu
 
 I’m a Machine Learning/MLOps engineer with 7+ YOE, with solid career in the banking sector, and I completed approximately half of the Master's in Data Science at the University of Porto (FCUP) (2024–2025) - dropped out and moved to the Netherlands.
 
-Currently, I’m based in Haarlem, Netherlands working as a Senior Machine Learning / AI Engineer at ABN AMRO, where we’re pioneering a more trustworthy, fast, responsive, and scalable banking environment. Here, I assist my team in identifying, and implementing more secure and reliable services, utilizing tools such as Python, C#, Kubernetes, Kafka, Docker, Databricks and Spark, besides routines related to model deployment, serving and monitoring. 
+Currently, I’m based in Haarlem, Netherlands working as a Senior Machine Learning / AI Engineer at ABN AMRO, where we’re pioneering a more trustworthy, fast, responsive, and scalable banking environment. Here, I assist my team in identifying, and implementing more secure and reliable services, utilizing tools such as Python, SQL, Docker, Kubernetes, Databricks, Azure/GCP, CI/CD and LangChain/LangGraph, besides routines related to model deployment, serving and monitoring. 
 
 In my free time, I’m always developing some project related to NBA and machine learning, sometimes a chatbot to deepen on NLP and Langchain studies, sometimes a predictor to focus on deep learning. Also, In academic field I also carry a Stanford's Machine Learning program by Andrew Ng and an IBM's Data Engineer professional certificate. 
 
 Some stuffs's about me:
 
 * 💾 Senior Machine Learning / AI Engineer @ ABN AMRO | LLM Platforms, MLOps & GenAI in Banking
-* 🐍 Also Python and VBA freelance developer
 * 🤖 [Stanford's Machine Learning course by Andrew NG course](https://www.coursera.org/account/accomplishments/certificate/W3F4C2HCN8NX)
 * 📊 [IBM's Data Engineer Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/certificate/68DU5GE695CJ)
 * 📩 How you can contact me: maximilianomeyer48@gmail.com
